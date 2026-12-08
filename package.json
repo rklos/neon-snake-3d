@@ -1,0 +1,33 @@
+{
+  "name": "nokia-3d-snake",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/main/main.cjs",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.main.json && vite build",
+    "typecheck": "tsc -p tsconfig.main.json --noEmit && vue-go-tsc --codegen=go --noEmit -p tsconfig.json",
+    "prestart": "npm run build",
+    "start": "electron .",
+    "prestart:software": "npm run build",
+    "start:software": "electron . --use-angle=swiftshader --enable-unsafe-swiftshader",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "^0.187.0",
+    "tone": "^15.1.22",
+    "vue": "^3.5.47"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "electron": "^45.6.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1",
+    "vue-go-tsc": "^0.3.11"
+  }
+}
