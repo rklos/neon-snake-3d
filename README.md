@@ -6,6 +6,18 @@ On Circuit, enter a Power Path at either diamond and follow every marked tile in
 
 On Causeway, reach the checkered finish on the top face. Follow the blue arrows for the wide detour or the gold arrows for the narrow shortcut with bonus energy. Neither route requires boost, and there is no time limit. On Honeycomb, collect every energy pickup to advance.
 
+## Screenshots and gameplay
+
+### Main menu
+
+![Neon Snake 3D main menu](docs/main-menu.png)
+
+### Level 9: Hex Hollow
+
+The snake slips through an opening, follows the Power Paths on the underside, and clears the board.
+
+![Level 9 gameplay showing the snake cross to the underside and clear the board](docs/level-09-hex-hollow.gif)
+
 ## Run locally
 
 Requires Node.js 24 or newer and a system with WebGL 2 support.
